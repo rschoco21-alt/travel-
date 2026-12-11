@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wayfare Travel — Easy Journeys &amp; Curated Escapes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <!-- Hero Screen with Frosted Glass Accents -->
+    <section class="hero-wrap">
+      <div class="hero-card">
+        <img src="assets/images/hero-coast.jpg" alt="Sunlit Mediterranean coastline" class="hero-bg">
+        <div class="hero-scrim"></div>
+
+        <div class="hero-floating-weather glass-pill-dark">
+          <span>☀</span>
+          <span>Amalfi Coast • 26°C Sunny</span>
+        </div>
+
+        <div class="hero-floating-badge glass-pill-light">
+          <span style="color:#f59e0b;">★</span>
+          <span>4.9 / 5 from 12,000+ trips</span>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">Travel made simple, light, and unforgettable.</h1>
+          <p class="hero-subtitle">
+            Browse curated beaches, alpine lakes, and island stays — plan your entire getaway in just a few clicks.
+          </p>
+
+          <form id="hero-search-form" class="glass-search-bar glass-surface-strong">
+            <div class="search-field">
+              <label for="hero-search-input">Where to?</label>
+              <input id="hero-search-input" type="text" placeholder="Santorini, Bali, Alps...">
+            </div>
+            <div class="search-field">
+              <label for="hero-category-select">Travel Style</label>
+              <select id="hero-category-select">
+                <option value="All">All Destinations</option>
+                <option value="Beaches">Sunny Beaches</option>
+                <option value="Islands">Island Escapes</option>
+                <option value="Mountains">Mountains &amp; Lakes</option>
+                <option value="Culture">Culture &amp; Heritage</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="hero-guests-select">Travelers</label>
+              <select id="hero-guests-select">
+                <option value="2">2 Travelers</option>
+                <option value="1">Solo (1)</option>
+                <option value="4">Family (4)</option>
+                <option value="6">Group (6+)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Explore Trips</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Glass Category Shortcuts -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="grid-4">
+          <a href="destinations.html?cat=Beaches" class="step-card glass-card reveal-item" style="--stagger-i:0;display:flex;align-items:center;gap:14px;padding:18px 20px;">
+            <span class="step-num" style="margin:0;flex-shrink:0;">🏖</span>
+            <div>
+              <strong style="display:block;font-size:0.98rem;">Beaches</strong>
+              <span style="font-size:0.84rem;color:var(--ink-secondary);">Bali &amp; Maldives</span>
+            </div>
+          </a>
+          <a href="destinations.html?cat=Islands" class="step-card glass-card reveal-item" style="--stagger-i:1;display:flex;align-items:center;gap:14px;padding:18px 20px;">
+            <span class="step-num" style="margin:0;flex-shrink:0;">⛵</span>
+            <div>
+              <strong style="display:block;font-size:0.98rem;">Islands</strong>
+              <span style="font-size:0.84rem;color:var(--ink-secondary);">Santorini &amp; Amalfi</span>
+            </div>
+          </a>
+          <a href="destinations.html?cat=Mountains" class="step-card glass-card reveal-item" style="--stagger-i:2;display:flex;align-items:center;gap:14px;padding:18px 20px;">
+            <span class="step-num" style="margin:0;flex-shrink:0;">🏔</span>
+            <div>
+              <strong style="display:block;font-size:0.98rem;">Mountains</strong>
+              <span style="font-size:0.84rem;color:var(--ink-secondary);">Swiss Alpine Lakes</span>
+            </div>
+          </a>
+          <a href="destinations.html?cat=Culture" class="step-card glass-card reveal-item" style="--stagger-i:3;display:flex;align-items:center;gap:14px;padding:18px 20px;">
+            <span class="step-num" style="margin:0;flex-shrink:0;">🎈</span>
+            <div>
+              <strong style="display:block;font-size:0.98rem;">Culture</strong>
+              <span style="font-size:0.84rem;color:var(--ink-secondary);">Cappadocia Trails</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Popular Picks</span>
+            <h2 class="section-title">Places Travelers Love Right Now</h2>
+            <p class="section-subtitle">Handpicked stays with frosted glass clarity and zero hidden surprises.</p>
+          </div>
+          <a href="destinations.html" class="btn btn-outline">View All Destinations →</a>
+        </div>
+
+        <div id="home-popular-grid" class="grid-4"></div>
+      </div>
+    </section>
+
+    <!-- Spotlight Glass Overlay Banner -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="spotlight-box">
+          <img src="assets/images/maldives-villa.jpg" alt="Maldives overwater villas" class="spotlight-bg">
+          <div class="spotlight-glass-card glass-surface-strong">
+            <span class="eyebrow">Seasonal Spotlight</span>
+            <h2 class="section-title" style="font-size:1.9rem;">Maldives Lagoon Escape</h2>
+            <p style="margin:12px 0 20px;color:var(--ink-secondary);font-size:0.96rem;">
+              4 days in a sunlit overwater villa with speedboat transfers, reef snorkeling, and all meals included.
+            </p>
+            <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+              <a href="booking.html?dest=maldives" class="btn btn-coral">Book From $1,450</a>
+              <a href="packages.html" class="btn btn-outline">See All Packages</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Easy 3-Step Glass Flow -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Easy Planning</span>
+            <h2 class="section-title">Three Simple Steps to Your Trip</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="step-card glass-card reveal-item" style="--stagger-i:0;">
+            <div class="step-num">01</div>
+            <h3>Pick Your Destination</h3>
+            <p>Filter easily by beaches, mountains, or islands and save your favorites to compare later.</p>
+          </div>
+          <div class="step-card glass-card reveal-item" style="--stagger-i:1;">
+            <div class="step-num">02</div>
+            <h3>Choose Stay &amp; Dates</h3>
+            <p>Step smoothly through dates, group size, and comfort tier with live glass price updates.</p>
+          </div>
+          <div class="step-card glass-card reveal-item" style="--stagger-i:2;">
+            <div class="step-num">03</div>
+            <h3>Pack &amp; Enjoy</h3>
+            <p>Everything from airport pickup to day-by-day plans arrives neatly in one place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

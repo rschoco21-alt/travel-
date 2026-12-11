@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations — Wayfare Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card glass-surface">
+          <div>
+            <span class="eyebrow">Screen 2 • Explore</span>
+            <h1 class="page-title">Find Your Next Destination</h1>
+            <p class="page-desc">
+              Filter by vibe or search by country. Tap the heart icon to save places or click Quick View for full highlights.
+            </p>
+          </div>
+          <span id="dest-count-label" class="glass-pill-light" style="padding:9px 18px;border-radius:999px;font-size:0.86rem;font-weight:600;">
+            Loading...
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="pill-group glass-surface" id="dest-category-pills">
+            <button type="button" class="filter-pill active" data-cat="All">All</button>
+            <button type="button" class="filter-pill" data-cat="Beaches">Beaches</button>
+            <button type="button" class="filter-pill" data-cat="Islands">Islands</button>
+            <button type="button" class="filter-pill" data-cat="Mountains">Mountains</button>
+            <button type="button" class="filter-pill" data-cat="Culture">Culture</button>
+          </div>
+
+          <label class="inline-search glass-surface" aria-label="Search destinations">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="dest-search-input" type="search" placeholder="Search city or country...">
+          </label>
+        </div>
+
+        <div id="destinations-grid" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

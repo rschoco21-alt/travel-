@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Help — Wayfare Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card glass-surface">
+          <div>
+            <span class="eyebrow">Screen 5 • Support &amp; Help</span>
+            <h1 class="page-title">We’re Here to Make Travel Easy</h1>
+            <p class="page-desc">
+              Quick answers to common trip questions, plus direct access to our friendly travel specialists.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frosted Glass Support Highlights -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="grid-3">
+          <div class="glass-card reveal-item" style="--stagger-i:0;padding:24px;border-radius:22px;">
+            <span class="eyebrow">24/7 Care</span>
+            <h3 style="margin-bottom:6px;">Live Trip Desk</h3>
+            <p style="font-size:0.92rem;color:var(--ink-secondary);">Reach a real trip coordinator anytime at <strong>hello@wayfare.travel</strong>.</p>
+          </div>
+          <div class="glass-card reveal-item" style="--stagger-i:1;padding:24px;border-radius:22px;">
+            <span class="eyebrow">Flexible Plans</span>
+            <h3 style="margin-bottom:6px;">Free Date Changes</h3>
+            <p style="font-size:0.92rem;color:var(--ink-secondary);">Shift travel dates up to 7 days before departure with zero fee.</p>
+          </div>
+          <div class="glass-card reveal-item" style="--stagger-i:2;padding:24px;border-radius:22px;">
+            <span class="eyebrow">Verified Stays</span>
+            <h3 style="margin-bottom:6px;">No Hidden Fees</h3>
+            <p style="font-size:0.92rem;color:var(--ink-secondary);">Transparent pricing covering stays, breakfasts, and local support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div>
+            <span class="eyebrow">FAQ</span>
+            <h2 class="section-title" style="margin-bottom:20px;">Quick Questions</h2>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              <div class="faq-item glass-surface open">
+                <button type="button" class="faq-trigger">
+                  <span>Can I customize any package before booking?</span>
+                  <span class="faq-symbol">−</span>
+                </button>
+                <div class="faq-collapse">
+                  <div class="faq-body">
+                    <p>Yes! Choose your preferred destination on the Book Trip screen and step through dates, stay comfort tier, or add-ons in seconds.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item glass-surface">
+                <button type="button" class="faq-trigger">
+                  <span>How do saved trips work across screens?</span>
+                  <span class="faq-symbol">+</span>
+                </button>
+                <div class="faq-collapse">
+                  <div class="faq-body">
+                    <p>Tap the heart icon on any destination card. Your saved list stays synced in the top navigation bar across every screen.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item glass-surface">
+                <button type="button" class="faq-trigger">
+                  <span>Are airport pickups included?</span>
+                  <span class="faq-symbol">+</span>
+                </button>
+                <div class="faq-collapse">
+                  <div class="faq-body">
+                    <p>Most packages include transfers, and you can toggle private airport pickup directly inside Step 2 of the booking wizard.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="form-panel glass-surface-strong">
+            <span class="eyebrow">Send a Note</span>
+            <h2 style="font-family:var(--font-serif);font-size:1.5rem;margin-bottom:18px;">Ask Us Anything</h2>
+            <div class="form-grid">
+              <div class="field-group full">
+                <label class="field-label" for="contact-name">Your Name</label>
+                <input id="contact-name" type="text" class="field-control" placeholder="Enter your name" required>
+              </div>
+              <div class="field-group full">
+                <label class="field-label" for="contact-email">Email</label>
+                <input id="contact-email" type="email" class="field-control" placeholder="you@example.com" required>
+              </div>
+              <div class="field-group full">
+                <label class="field-label" for="contact-msg">Message</label>
+                <textarea id="contact-msg" rows="4" class="field-control" placeholder="Where would you like to travel?" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top:18px;width:100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

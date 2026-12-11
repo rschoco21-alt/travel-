@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Packages — Wayfare Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card glass-surface">
+          <div>
+            <span class="eyebrow">Screen 3 • Ready-Made Trips</span>
+            <h1 class="page-title">Curated Multi-Day Packages</h1>
+            <p class="page-desc">
+              Every package includes handpicked stays, transfers, and smooth expandable day-by-day plans.
+            </p>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Customize a Trip</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="pill-group glass-surface" id="package-style-pills">
+            <button type="button" class="filter-pill active" data-style="All">All Packages</button>
+            <button type="button" class="filter-pill" data-style="Relaxed">Relaxed</button>
+            <button type="button" class="filter-pill" data-style="Scenic">Scenic</button>
+            <button type="button" class="filter-pill" data-style="Culture">Culture</button>
+          </div>
+        </div>
+
+        <div id="packages-list" style="display:flex;flex-direction:column;gap:24px;"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

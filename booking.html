@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Trip — Wayfare Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card glass-surface">
+          <div>
+            <span class="eyebrow">Screen 4 • Quick Glass Booking</span>
+            <h1 class="page-title">Plan &amp; Book in 3 Easy Steps</h1>
+            <p class="page-desc">
+              Switch smoothly between steps — pick your spot, customize stay comfort, and confirm with a live glass summary.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="booking-layout">
+          <div>
+            <!-- Interactive Glass Step Tabs -->
+            <div class="booking-steps-bar glass-surface" role="tablist" aria-label="Booking steps">
+              <button type="button" class="step-tab-btn active" data-step="1" role="tab" aria-selected="true">
+                <span class="step-tab-num">1</span>
+                <span>Where &amp; When</span>
+              </button>
+              <button type="button" class="step-tab-btn" data-step="2" role="tab" aria-selected="false">
+                <span class="step-tab-num">2</span>
+                <span>Stay &amp; Extras</span>
+              </button>
+              <button type="button" class="step-tab-btn" data-step="3" role="tab" aria-selected="false">
+                <span class="step-tab-num">3</span>
+                <span>Your Details</span>
+              </button>
+            </div>
+
+            <form id="booking-form" class="form-panel glass-surface-strong">
+              <!-- Step 1: Destination, Date & Travelers -->
+              <div class="booking-step-pane active" data-step-pane="1">
+                <h2 style="font-family:var(--font-serif);font-size:1.45rem;margin-bottom:18px;">Step 1: Destination &amp; Dates</h2>
+                <div class="form-grid">
+                  <div class="field-group full">
+                    <label class="field-label" for="book-destination">Choose Destination</label>
+                    <select id="book-destination" class="field-control"></select>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="book-date">Departure Date</label>
+                    <input id="book-date" type="date" class="field-control" required>
+                  </div>
+
+                  <div class="field-group">
+                    <span class="field-label">Travelers</span>
+                    <div class="stepper">
+                      <button type="button" id="guests-minus" aria-label="Decrease travelers">−</button>
+                      <strong id="guests-count" style="min-width:22px;text-align:center;">2</strong>
+                      <button type="button" id="guests-plus" aria-label="Increase travelers">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="step-actions-row">
+                  <span style="font-size:0.85rem;color:var(--ink-secondary);">Next: Choose your stay comfort tier</span>
+                  <button type="button" class="btn btn-primary js-next-step" data-next="2">Continue to Stay &amp; Extras →</button>
+                </div>
+              </div>
+
+              <!-- Step 2: Stay Tier & Helpful Add-ons -->
+              <div class="booking-step-pane" data-step-pane="2">
+                <h2 style="font-family:var(--font-serif);font-size:1.45rem;margin-bottom:18px;">Step 2: Comfort Tier &amp; Extras</h2>
+                <div class="form-grid">
+                  <div class="field-group full">
+                    <span class="field-label">Stay Comfort Tier</span>
+                    <div class="tier-options">
+                      <button type="button" class="tier-card" data-mult="0.85" data-label="Essential">
+                        <strong>Essential</strong>
+                        <span>Cozy 3★ Stays (−15%)</span>
+                      </button>
+                      <button type="button" class="tier-card selected" data-mult="1" data-label="Comfort">
+                        <strong>Comfort</strong>
+                        <span>Boutique 4★ (Standard)</span>
+                      </button>
+                      <button type="button" class="tier-card" data-mult="1.35" data-label="Luxury">
+                        <strong>Luxury</strong>
+                        <span>5★ Resort (+35%)</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="field-group full">
+                    <span class="field-label">Helpful Add-ons</span>
+                    <div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:4px;">
+                      <label class="addon-pill-check">
+                        <input type="checkbox" id="addon-airport" checked> Private Airport Pickup (+$45)
+                      </label>
+                      <label class="addon-pill-check">
+                        <input type="checkbox" id="addon-guide"> Local Day Guide (+$85)
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="step-actions-row">
+                  <button type="button" class="btn btn-outline js-prev-step" data-prev="1">← Back</button>
+                  <button type="button" class="btn btn-primary js-next-step" data-next="3">Continue to Your Details →</button>
+                </div>
+              </div>
+
+              <!-- Step 3: Traveler Info & Confirm -->
+              <div class="booking-step-pane" data-step-pane="3">
+                <h2 style="font-family:var(--font-serif);font-size:1.45rem;margin-bottom:18px;">Step 3: Traveler Information</h2>
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label class="field-label" for="book-name">Your Full Name</label>
+                    <input id="book-name" type="text" class="field-control" placeholder="e.g. Aarav Kumar" required>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="book-email">Email Address</label>
+                    <input id="book-email" type="email" class="field-control" placeholder="you@example.com" required>
+                  </div>
+
+                  <div class="field-group full">
+                    <label class="field-label" for="book-notes">Special Requests (Optional)</label>
+                    <input id="book-notes" type="text" class="field-control" placeholder="Window seat, vegetarian meals, honeymoon setup...">
+                  </div>
+                </div>
+
+                <div class="step-actions-row">
+                  <button type="button" class="btn btn-outline js-prev-step" data-prev="2">← Back</button>
+                  <button type="submit" class="btn btn-primary btn-lg">Confirm Booking</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Sticky Glass Summary Card -->
+          <aside class="booking-summary-wrap">
+            <div class="summary-glass glass-surface-strong">
+              <span class="eyebrow">Live Estimate</span>
+              <h3 id="sum-dest-name" style="font-family:var(--font-serif);font-size:1.5rem;">Santorini Cliffs</h3>
+              <p id="sum-dest-days" style="color:var(--ink-secondary);font-size:0.9rem;margin-bottom:16px;">5 Days • Comfort Stay</p>
+
+              <div class="summary-row">
+                <span>Travelers</span>
+                <strong id="sum-guests">2 Travelers</strong>
+              </div>
+              <div class="summary-row">
+                <span>Stay &amp; Experiences</span>
+                <strong id="sum-base">$1,780</strong>
+              </div>
+              <div class="summary-row">
+                <span>Selected Add-ons</span>
+                <strong id="sum-addons">$45</strong>
+              </div>
+              <div class="summary-total">
+                <span>Total Estimate</span>
+                <span class="amount" id="sum-total">$1,825</span>
+              </div>
+              <p style="margin-top:12px;font-size:0.82rem;color:var(--ink-muted);">
+                Free cancellation up to 7 days before travel. No payment charged until itinerary approval.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Booking Confirmation Modal (Direct child of body so fixed backdrop always covers full viewport) -->
+  <div id="booking-confirm-modal" class="overlay-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-glass glass-surface-strong" style="padding:32px;text-align:center;">
+      <div style="width:58px;height:58px;margin:0 auto 14px;border-radius:50%;background:var(--teal-soft);color:var(--teal-dark);display:grid;place-items:center;font-size:1.6rem;font-weight:700;">✓</div>
+      <h2 id="confirm-modal-title" style="font-family:var(--font-serif);font-size:1.75rem;margin-bottom:10px;">Trip Reserved!</h2>
+      <p id="confirm-msg" style="color:var(--ink-secondary);margin-bottom:22px;"></p>
+      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-outline js-close-confirm">Edit Details</button>
+        <a href="index.html" class="btn btn-primary">Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
